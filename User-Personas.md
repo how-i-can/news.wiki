@@ -1,5 +1,4 @@
-![News reader personas developed 04/06/19](https://postimg.cc/Wd8J4rTK)
-
+![News reader personas developed 04/06/19](https://postimg.cc/Wd8J4rTK "Two personas from interview work")
 
 ***
 
