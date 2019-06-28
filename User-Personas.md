@@ -1,4 +1,4 @@
-![News reader personas developed 04/06/19](https://postimg.cc/Wd8J4rTK "Two personas from interview work")
+![News reader personas developed 04/06/19](https://i.postimg.cc/XvSKQchV/User-Story-Map-MVP-design-space-9.jpg "Two personas from interview work")
 
 ***
 
