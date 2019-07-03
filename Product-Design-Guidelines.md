@@ -1,5 +1,5 @@
 ## Keep users in mind ##
-Consider how Perch fits into people's information ecosystem and what there needs are. Including before and after using Perch.
+Consider how Perch fits into people's information ecosystem and needs. Including before and after using Perch.
 
 ## Keep it fresh ##
 Our user base is young adults. Don't be afraid to be bold, but never at the expense of clarity. 
