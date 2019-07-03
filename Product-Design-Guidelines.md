@@ -1,5 +1,5 @@
 ## Keep users in mind ##
-Consider how Perch fits into people's information ecosystem and needs - including before and after using Perch. Designing for accessibility.
+Consider how Perch fits into people's information ecosystem and needs - including before and after using Perch. Design for accessibility.
 
 
 ## Keep it fresh ##
