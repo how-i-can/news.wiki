@@ -1,5 +1,6 @@
 ## Keep users in mind ##
-Consider how Perch fits into people's information ecosystem and needs - including before and after using Perch.
+Consider how Perch fits into people's information ecosystem and needs - including before and after using Perch. Designing for accessibility.
+
 
 ## Keep it fresh ##
 Our user base is young adults. Don't be afraid to be bold, but never at the expense of clarity. 
