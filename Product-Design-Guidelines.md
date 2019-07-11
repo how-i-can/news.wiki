@@ -16,7 +16,7 @@ Core to our values is learning and growth. Explore designs, but think about them
 
 ## Style Guide ##
 
-### Main Branding Colors###
+### Main Branding Colors ###
 Perch uses a range of toned, cool colors against white (#ffffff) to convey a sense of competence while feeling calm and open.  
 
 Midtone color#87BCBF
