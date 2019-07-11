@@ -97,16 +97,18 @@ Specifics:
 |Audit accessibility solutions
 |Support our user base across a variety of context needs
 |-
-|Prototype Testing
+|Prototype testing
 |Validate designs and help refine interactions
 |}
 
 Specifics:
 :Wireframe Proposals
 ::Done By: Lauren, Jenny, Magalay, Tayopa
+:: We design brainstormed independently then came together to reach design consensus.  
 
 :Paper Prototype Testing
 ::Done By: Tayopa
+:: Mid-fidelity frames were printed out and tested for navigation tasks and general look/feel.
 
 :Workshop Discussion
 ::Done By: Lauren, Sarah, Jenny, Tayopa, Renee, Maria, Anna
