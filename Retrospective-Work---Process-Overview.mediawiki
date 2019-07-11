@@ -3,8 +3,8 @@ How I Can/ Retrospective Plan, Cohort 1
 The purpose of this document is to outline our  prior guideposts for research in support of HowICan’s project Narrow Perspectives for News. The product will be a web based tool that supports people’s news reading, allowing them to more easily make good judgments about news sources and gain feelings of control over their news consumption. 
 Our work was broken into three phases. Foundational research oriented our group by identifying our users and market opportunities. Discovery  helped us understand users more deeply to inform design solution thinking. Our Summative phase will help verify our feature benefits, affective appeal, and gather benchmarks for ongoing improvement.
 
-
-Foundational Research 
+----
+'''Foundational Research'''
 
 {| class="wikitable"
 ! style="background-color:#ffccc9;" | Goals
@@ -19,3 +19,67 @@ Foundational Research
 | Gain foundational knowledge of the current solution space
 | Differentiate ourselves from competitors. Understand the strengths and opportunities of existing solutions
 |}
+
+Specifics: 
+:Background research via public organization and news group reports.
+::Done by: Tayopa 
+::Short version of this document on Github wiki _Problem and Audience_
+
+:Expert review/heuristic analysis of competition 
+::Done by: Adelena, Ariella, Jenny, Tayopa
+::Major findings: While existing solutions allow for a good variety of news sources and the ability to compare information, feature placement and function was not always clear. Additionally existing solutions are not optimized to be used  in a mobile context
+
+:Lean UX Canvas Workshop
+::Done by: Anna, Jenny, Rooshy, Soha, Tayopa
+::We clarified our assumptions regarding users, product benefits, and outcomes in order to focus our research and design efforts.
+----
+'''Discovery/ Knowledge Gaps'''
+
+{| class="wikitable"
+! style="background-color:#ffccc9;" | Goals
+! style="background-color:#ffccc9;" | Provide
+|-
+| style="background-color:#ffffff;" | Know what information people use to assess news currently
+| Support existing patterns and hypothesis about creation of new, useful, information presentation
+|-
+| Understand our users current news reading behavior habits
+| Design for context of use, frequency, setting, etc.
+|-
+|Create Personas
+|Have an efficient reference to remind and inform all project members of our target users goals, needs, behaviors, and obstacles so they can gain efficiency when performing their job tasks
+|}
+
+Specifics: 
+:User interview with news task 
+::Done by: Tayopa, Jenny, Magaly, with support by Pauli, Mariya, Mae, Sarah
+::Short version of this document on Github _Retrospective Work Consolidated Interview Insights_
+
+:Personas
+::Done By: Tayopa, Magaly, Mae
+::Available on Github  _ User Personas_
+
+:User Scenario /Story Map
+::Done By: Mae, Tayopa, Jenny, Magalay
+::Available on Github _Retrospective Work User Story Map_
+
+----
+'''Analysis - With UX Design'''
+
+{| class="wikitable"
+! style="background-color:#ffccc9;" | Goals
+! style="background-color:#ffccc9;" | Provide
+|-
+| style="background-color:#ffffff;" | Synthesize and communicate research findings with the design team
+| Define our goals and achievable scope for MVP
+|}
+
+Specifics:
+:User Story Workshop 
+::Done By: Mae, Tayopa, Jenny, Magalay, Sarah
+::Available on Github _User Story Archive_
+
+:API Selection
+::Done By: Lauren, Renee, Tayopa
+:: Newsapi.org
+
+----
