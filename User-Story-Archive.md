@@ -7,14 +7,14 @@ During our workshop ideation, we performed a story mapping exercise. From this u
 
 | Proposed MVP stories |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| critical capabilities/  (This is MVP) |
+| **critical capabilities/  (This is MVP)** |
 | We believe that providing default current news headlines for users like Kate—  we will be a viable choice for news first point of contact— we will know it is correct when users navigate to us to keep up with news |
 | We believe that having the ability to search— for all users — will achieve allow people to find information on specific topic keywords— we will know it is correct when they are able to use the search to find information relevant to their searched topic |
 | We believe that clearly marking news sources for all users — will allow them to know and build expectations — we will know it is correct when people can state where an article is coming from |
 | We believe that by providing headlines for users—they will be able to quickly check top level information and build expectations about articles— we will know it is correct when they use the headline to select/explore further |
 | We believe that allowing people to click through to the original article for all users — will allow people to read full articles we will know it is correct when people click through to read an article |
 | We believe that by providing a way to access news via a mobile device for users like Kate we will allow them to access news in a way that fits into their day. we will know it is correct when people check news with a mobile device |
-| Commercial acceptance capabilities |
+| **Commercial acceptance capabilities** |
 | We believe that the ability to check an author's history  will allow users to both keep up with authors they trust and assess topic expertise and quality. we will know it is correct when users view articles by author |
 | We believe that by comparing multiple articles all our users — will see an overview of differing news — we will know it is correct when they can articulate a difference or similarity in coverage |
 | We believe that allowing people to select sources — our users — will feel in control of their news reading— we will know it is correct when they choose specific sources |
@@ -23,7 +23,7 @@ During our workshop ideation, we performed a story mapping exercise. From this u
 | We believe that allowing people to select multiple sources  for all users  will allow people to begin to compare perspectives. We will know it is correct when people use multiple sources to explore news |
 | We believe that having news articles update regularly for all users will achieve keeping users active and interested on the site.  We will know it is correct when they re-check the site to view new headlines. |
 | We believe that providing pew (or other?) readership information — will help all users understand outlets likely worldview. we will know it is correct when users use readership information to help select sources |
-| nice to haves |
+| **nice to haves** |
 | We believe that the ability to track sources users like— will allow users to curate favorite sources— we will know it is correct when users return to favorite sources |
 | We believe that providing a timeline view of old coverage will allow users to see how coverage has changed over time we will know it is correct when users explore previous coverage of a topic |
 | We want to tag headlines because it’ll let the user know what kind of article they are going to read Ex. Health We believe that including tags for article headlines for all users will achieve being able to find out what the article is about easily— we will know it is correct when tags will be visible on all articles in our app |
