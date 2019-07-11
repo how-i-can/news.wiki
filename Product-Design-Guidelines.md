@@ -20,10 +20,12 @@ Core to our values is learning and growth. Explore designs, but think about them
 Perch uses a range of toned, cool colors against white (#ffffff) to convey a sense of competence while feeling calm and open.  
 
 Midtone color#87BCBF
+
 Dark color #084D67
+
 Light color #7FAAAC
 
-Other colors 
+
 
 ### Fonts ###
 We are using the Source Sans Pro family of fonts, an open source set of fonts that renders well in smaller sizes and has an unassuming feel. 
