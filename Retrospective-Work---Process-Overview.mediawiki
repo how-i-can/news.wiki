@@ -63,7 +63,7 @@ Specifics:
 ::Available on Github _Retrospective Work User Story Map_
 
 ----
-'''Analysis - With UX Design'''
+'''Analysis'''
 
 {| class="wikitable"
 ! style="background-color:#ffccc9;" | Goals
@@ -83,3 +83,34 @@ Specifics:
 :: Newsapi.org
 
 ----
+'''Design'''
+{| class="wikitable"
+! style="background-color:#ffccc9;" | Goals
+! style="background-color:#ffccc9;" | Provide
+|-
+| style="background-color:#ffffff;" | Workshopping design directions
+| Ideating creative solution directons
+|-
+|Check alignment of design solutions with user needs
+|Confidently execute our approach efficiently 
+|-
+|Audit accessibility solutions
+|Support our user base across a variety of context needs
+|-
+|Prototype Testing
+|Validate designs and help refine interactions
+|}
+
+Specifics:
+:Wireframe Proposals
+::Done By: Lauren, Jenny, Magalay, Tayopa
+
+:Paper Prototype Testing
+::Done By: Tayopa
+
+:Workshop Discussion
+::Done By: Lauren, Sarah, Jenny, Tayopa, Renee, Maria, Anna
+
+:Design Iteration
+:: Done By: Jenny
+
