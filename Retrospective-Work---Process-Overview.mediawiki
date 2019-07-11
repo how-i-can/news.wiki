@@ -4,7 +4,6 @@ The purpose of this document is to outline our  prior guideposts for research in
 Our work was broken into three phases. Foundational research oriented our group by identifying our users and market opportunities. Discovery  helped us understand users more deeply to inform design solution thinking. Our Summative phase will help verify our feature benefits, affective appeal, and gather benchmarks for ongoing improvement.
 
 
-***
 Foundational Research 
 
 {| class="wikitable"
