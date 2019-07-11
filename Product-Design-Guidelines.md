@@ -28,7 +28,7 @@ Light color #7FAAAC
 
 
 ### Fonts ###
-We are using the Source Sans Pro family of fonts, an open source set of fonts that renders well in smaller sizes and has an unassuming feel. 
+We are using the Source Sans Pro family of fonts, an open source set of fonts that works well in smaller sizes and has an unassuming feel. 
 
 Text Top level information on regular screens
 Source Sans Pro Bold, 18 pt
