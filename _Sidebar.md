@@ -5,7 +5,7 @@
 
 ***
 
-## **Quicklinks**
+## **Quick links**
 
 ### Background
 Key Pages
