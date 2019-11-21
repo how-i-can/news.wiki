@@ -31,7 +31,8 @@ From your GitBash or terminal command line, navigate to the code's directory and
 
 4. Use the *base* branch dropdown menu to select the branch you'd like to merge changes into, then use the compare branch drop-down menu to choose the topic branch you made your changes in
 
-5. Type a title and description for your pull request
+5. Type a title and description for your pull request.  
+   * The title of the PR should match the title of the User Story in Trello
 
 6. To create a pull request that is ready for review, click **Create Pull Requests**
 
@@ -51,5 +52,12 @@ After your pull request is created, add at least one reviewer to your code reque
 
 [See Github Help for more information](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/requesting-a-pull-request-review) on adding a reviewer to your pull request
 
+
+### Add Comments to your PR
+
+* As the developer, it is also a good practice to add a "Test Plan" comment on your pull request suggesting how the feature is expected to behave. See example below:
+   * Test Plan
+   Enter text in search. Results should appear
+   Press x button. Text should clear. Results should reset.
 
 Up Next: Performing a Code Review <!-- ADD LINK TO PERFORMING CODE REVIEW PAGE -->
