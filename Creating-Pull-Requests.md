@@ -4,8 +4,9 @@ After completing a feature, the developer working on a feature instantiates a ne
 
 Generally, this process occurs in three steps:
 1. Push your code to Github
-2. Create a pull request
-3. Add reviewers to a pull request
+2. Create a pull request (PR)
+3. Add reviewers to the PR
+4. Add a test plan to the PR using a comment
 
 *** 
 
@@ -19,7 +20,7 @@ From your GitBash or terminal command line, navigate to the code's directory and
 
 **Note:** your branch name should follow the naming convention: *myUserName/issue-or-feature*
 
-### Create a Pull Request 
+### Create a Pull Request
 
 1. On Github navigate to the main page of the repository
 
@@ -40,7 +41,7 @@ From your GitBash or terminal command line, navigate to the code's directory and
 
 After your pull request is created, add at least one reviewer to your code request on Github using the steps below:
 
-1. Under your repository name, click **Pull Requests**
+1. Navigate to Github the [news repository pull request](https://github.com/how-i-can/news/pulls) page. 
 
 2. Click the newly created pull request
 
@@ -51,11 +52,18 @@ After your pull request is created, add at least one reviewer to your code reque
 [See Github Help for more information](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/requesting-a-pull-request-review) on adding a reviewer to your pull request
 
 
-### Add Comments to your PR
+### Add the Test Plan to the Pull Request
 
-* As the developer, it is also a good practice to add a "Test Plan" comment on your pull request suggesting how the feature is expected to behave. See example below:
-   * Test Plan
-   Enter text in search. Results should appear
+Test plans help the reviewer have a clear picture on how a change should behave.  Without a test plan, the code reviewer would not know what the expected functionality of updated code is. Add a comment to the pull request  using the steps below:
+
+1. Navigate to Github the [news repository pull request](https://github.com/how-i-can/news/pulls) page. 
+
+2. Click the newly created pull request
+
+3. Add a comment to the pull request with the test plan.  Here is a sample comment:
+   * Test Plan <br>
+   Enter text in search. Results should appear. <br>
    Press x button. Text should clear. Results should reset.
 
-Up Next: Performing a Code Review <!-- ADD LINK TO PERFORMING CODE REVIEW PAGE -->
+
+Up Next: [Performing a Code Review](https://github.com/how-i-can/news/wiki/Code-Reviews)
