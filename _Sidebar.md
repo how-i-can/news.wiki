@@ -8,7 +8,6 @@
 ## **Quick links**
 
 ### Background
-Key Pages
 * [Product Design Guidelines][/design/guide]
 
 ### Workflow
