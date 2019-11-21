@@ -9,6 +9,8 @@ Generally, this process occurs in three steps:
 2. Create a pull request
 3. Add reviewers to a pull request
 
+*** 
+
 ###  Push your code to Github
 
 Before initiating your pull request, you must first push the branch with your updated code to github.
