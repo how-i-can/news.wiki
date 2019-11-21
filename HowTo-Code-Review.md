@@ -8,7 +8,8 @@ Overall steps in a code review include:
 2. Pull the latest version of the code base to your local computer
 3. Test the code to ensure all of the acceptance criteria as stated in the user story (in Trello) is met <!--ADD LINK TO CREATION OF A CARD-->
 4. Locate the pull request (PR) on Github and leave relevant feedback
-5. If all of the acceptance criteria is met, approve the pull request
+5. If all of the acceptance criteria is met, approve the pull request and merge it into the main branch
+   * If there are multiple reviewers, ensure the code has also been approved by the other reviewers.
 
 *** 
 
@@ -35,11 +36,20 @@ You can find the name of the branch with the code from the open PR in Github.
 * Run the code <!--Link to instructions on how to get the code up and running-->
 * Ensure the acceptance criteria on the Trello card is met
 
-## Leaving Feedback
+## Leaving Feedback on a PR
 
 After you have tested the acceptance criteria, leave your feedback on the Github PR.
 
 * Navigate to Github the [news repository pull request](https://github.com/how-i-can/news/pulls) page. 
 * Select the PR you are reviewing from the list
 * Leave your feedback as a comment
-* If all of the acceptance criteria is met, approve the pull request
+
+
+## Merging a PR
+
+* If all of the acceptance criteria is met, approve the pull request by merging it into the main branch.
+
+
+[See Github Help for more information](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/merging-a-pull-request) on merging a pull request
+
+
