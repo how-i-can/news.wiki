@@ -1,6 +1,6 @@
 # Performing a Code Review
 
-All developers should ideally perform at least one code review, but any team member is welcomed to do so.  Code reviews are conducted through [Github pull requests]()<!--ADD LINK FOR PULL REQUEST PAGE-->. You may be requested to perform a code review by being added as a reviewer to a pull request (PR).  Alternatively, you can opt to review an open PR.
+All developers should ideally perform at least one code review, but any team member is welcomed to do so.  Code reviews are conducted through [Github pull requests](https://github.com/how-i-can/news/wiki/Creating-Pull-Requests). You may be requested to perform a code review by being added as a reviewer to a pull request (PR).  Alternatively, you can opt to review an open PR.
 
 Overall steps in a code review include: 
 
