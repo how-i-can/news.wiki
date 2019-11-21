@@ -1,12 +1,16 @@
-## Intro
+### Navigation
 
 * [Home][/]
 * [Table of Contents][/toc]
 
-Key Pages
+***
+
+### Background
 * [Product Design Guidelines][/design/guide]
 
+***
 
+## Workflow
 
 
 [/]: https://github.com/how-i-can/news/wiki
