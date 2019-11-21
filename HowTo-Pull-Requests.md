@@ -1,8 +1,8 @@
-## Creating Pull Requests
+# Creating Pull Requests
 
-A pull request notifies the team that your feature/fix has been completed and is ready for integration within the larger code base.  
+A pull request (PR) notifies the team that your feature/fix has been completed and is ready for integration within the larger code base.  
 
-After completing a feature, the developer working on a feature instantiates a new pull request. Another team member performs a *code review* before requesting changes or accepting the pull request. 
+After completing a feature, the developer working on a feature instantiates a new pull request (PR). Another team member performs a *code review* before requesting changes or accepting the pull request. 
 
 Generally, this process occurs in three steps:
 1. Push your code to Github

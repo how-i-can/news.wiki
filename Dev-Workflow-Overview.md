@@ -1,4 +1,4 @@
-## Dev Workflow Overview
+# Dev Workflow Overview
 
 1. An issue or new feature is agreed upon by two or more team members
 2. A card is created on Trello
